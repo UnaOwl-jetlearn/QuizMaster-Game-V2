@@ -1,0 +1,14 @@
+1.Which everyday food is technically a berry,banana,strawberry,raspberry,apple,1
+2.Which animal can't jump,elephant,kangaroo,rabbit,goat,1
+3.Which month has the fewest total days over a 4-year cycle,February,April,June,September,1
+4.Which object was invented first,pencil,lightbulb,telephone,airplane,1
+5.Which of these is a vegetable by cooking use,tomato,apple,grape,banana,1
+6.Which planet rotates in the opposite direction,Venus,Mars,Jupiter,Earth,1
+7.Which common item was originally made for soldiers,duct tape,scissors,flashlight,thermos,1
+8.Which animal has fingerprints similar to humans,koala,dog,cat,otter,1
+9.Which country has no official capital,Bolivia,Canada,Australia,Switzerland,1
+10.Which metal is liquid at room temperature,mercury,aluminum,iron,zinc,1
+11.Which bird can fly backwards,hummingbird,eagle,owl,parrot,1
+12.Which of these is the fastest land animal,cheetah,horse,greyhound,ostrich,1
+13.Which food never spoils,honey,bread,olive oil,cheese,1
+14.Which ocean is the largest,Pacific,Atlantic,Indian,Arctic,1
